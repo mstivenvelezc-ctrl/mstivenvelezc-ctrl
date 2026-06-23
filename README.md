@@ -88,7 +88,6 @@
 ### 🌱 Aprendiendo ahora
 
 - 🧠 Arquitecturas avanzadas de **agentes de IA** y diseño multi-tenant de servidores MCP
-- 🔐 Seguridad en aplicaciones web
 
 ---
 
